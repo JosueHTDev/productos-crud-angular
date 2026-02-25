@@ -1,0 +1,33 @@
+/* Global styles */
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+
+/* Card improvements */
+.card {
+  border-radius: 12px !important;
+}
+
+/* Smooth transitions */
+.btn {
+  transition: all 0.2s ease;
+}
+
+/* Table row hover */
+.table-hover tbody tr:hover {
+  background-color: rgba(13, 110, 253, 0.04);
+}
+
+/* Focus ring */
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.15);
+}
+
+/* Badge fixes */
+.badge {
+  font-weight: 500;
+}

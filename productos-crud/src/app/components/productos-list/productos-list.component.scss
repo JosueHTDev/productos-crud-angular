@@ -1,0 +1,21 @@
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.table > :not(caption) > * > * {
+  padding: 0.85rem 0.75rem;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.badge.rounded-pill {
+  font-size: 0.75rem;
+  padding: 0.35em 0.75em;
+}
